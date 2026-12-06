@@ -443,6 +443,7 @@ public class ChatCompletion extends Task implements RunnableTask<ChatCompletion.
                 .toolExecutions(output.getToolExecutions())
                 .intermediateResponses(output.getIntermediateResponses())
                 .requestDuration(requestDuration)
+                .thinking(output.getThinking())
                 .sources(output.getSources())
                 .modelName(output.getModelName())
                 .build();
